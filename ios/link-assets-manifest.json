@@ -1,0 +1,21 @@
+{
+  "migIndex": 1,
+  "data": [
+    {
+      "path": "assets/fonts/NotoSansTamil-Bold.ttf",
+      "sha1": "640a33d0ff1b0e26d94a8098ae783236a90d05f3"
+    },
+    {
+      "path": "assets/fonts/NotoSansTamil-Medium.ttf",
+      "sha1": "7f8302ac0003be757143a52f9456a17e9eba9690"
+    },
+    {
+      "path": "assets/fonts/NotoSansTamil-Regular.ttf",
+      "sha1": "0130d8a4e087eb6543c02a807492dfa143968be5"
+    },
+    {
+      "path": "assets/fonts/NotoSansTamil-SemiBold.ttf",
+      "sha1": "a125e779bace43235fe214130b5397390e71fbd7"
+    }
+  ]
+}

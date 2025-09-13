@@ -1,0 +1,52 @@
+{
+	"tailwindStyleBlock": {
+		"scope": "typescriptreact",
+		"prefix": "makestyle",
+		"body": [
+			" style={[tailwind('$1')$2]}"
+		],
+		"description": "tailwind Style Basic Block"
+	},
+	"BasicView": {
+		"scope": "typescriptreact",
+		"prefix": "rnview",
+		"body": [
+			"<View style={[tailwind(\"flex-row\")]}>",
+			"   ",
+			"</View>"
+		],
+		"description": "Basic Local Image"
+	},
+	"BasicText": {
+		"scope": "typescriptreact",
+		"prefix": "rntext",
+		"body": [
+			"<Text style={[tailwind(\"font-regular font-15\")]}>${1}</Text>",
+		],
+		"description": "Basic Local Image"
+	},
+	"JS Function": {
+		"prefix": "jsfun",
+		"body": [
+			"const ${1} = async () =>{",
+			"  ${2}",
+			"}"
+		],
+		"description": "JS Function"
+	},
+	"React Use State": {
+		"prefix": "rstate",
+		"body": [
+			"const [${1}, ${2}] = useState(${3})",
+		],
+		"description": "React Use State"
+	},
+	"Redux UseSelector": {
+		"prefix": "rdxselect",
+		"body": [
+			"const ${1}State = useSelector(state => state.user.${1})",
+		],
+		"description": "Redux UseSelector"
+	},
+}
+
